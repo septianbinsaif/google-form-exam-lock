@@ -4,8 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#061426">
+  <meta name="application-name" content="GOOGLE FORM EXAM LOCK">
+  <meta name="app-version" content="3.3.0">
   <title>GOOGLE FORM EXAM LOCK | Secure Examination Browser</title>
-  <meta name="description" content="Aplikasi Android pendamping ujian Google Form. Pindai QR, masukkan tautan ujian, dan gunakan perlindungan sesi melalui satu aplikasi.">
+  <meta name="description" content="Aplikasi Android pendamping ujian Google Forms dengan pemindaian barcode, input tautan, verifikasi shortlink termasuk halaman perantara, dan perlindungan sesi ujian.">
   <link rel="canonical" href="https://septianbinsaif.github.io/google-form-exam-lock/">
   <link rel="icon" type="image/svg+xml" href="https://septianbinsaif.github.io/google-form-exam-lock/favicon.svg">
   <meta property="og:type" content="website">
@@ -13,7 +15,7 @@
   <meta property="og:site_name" content="GOOGLE FORM EXAM LOCK">
   <meta property="og:url" content="https://septianbinsaif.github.io/google-form-exam-lock/">
   <meta property="og:title" content="GOOGLE FORM EXAM LOCK | Secure Examination Browser">
-  <meta property="og:description" content="Aplikasi Android pendamping ujian Google Form. Pindai QR, masukkan tautan ujian, dan gunakan perlindungan sesi selama ujian.">
+  <meta property="og:description" content="Pindai barcode, selesaikan halaman perantara shortlink bila diperlukan, dan verifikasi tujuan akhir sebelum membuka Google Forms.">
   <meta property="og:image" content="https://septianbinsaif.github.io/google-form-exam-lock/og-preview-v3.jpg">
   <meta property="og:image:secure_url" content="https://septianbinsaif.github.io/google-form-exam-lock/og-preview-v3.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -22,7 +24,7 @@
   <meta property="og:image:alt" content="Ilustrasi 3D smartphone ujian, pemindai QR, dan perisai keamanan Google Form Exam Lock">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="GOOGLE FORM EXAM LOCK | Secure Examination Browser">
-  <meta name="twitter:description" content="Aplikasi Android pendamping ujian Google Form dengan pemindaian QR dan perlindungan sesi.">
+  <meta name="twitter:description" content="Aplikasi Android untuk memindai barcode, memverifikasi shortlink, dan membuka Google Forms dengan perlindungan sesi.">
   <meta name="twitter:image" content="https://septianbinsaif.github.io/google-form-exam-lock/og-preview-v3.jpg">
   <style>
     :root{--bg:#061426;--bg2:#0a1e35;--panel:#102a48;--gold:#edbd70;--gold2:#ffdfa5;--blue:#238dff;--text:#f2f6fc;--muted:#afc0d4;--line:rgba(237,189,112,.2);--green:#45d49a}
@@ -49,44 +51,45 @@
       <div class="hero-copy">
         <div class="eyebrow"><i class="dot"></i> Secure Examination Browser</div>
         <h1>Ujian lebih <span>terarah.</span></h1>
-        <p class="lead">Satu aplikasi Android pendamping untuk membuka ujian berbasis Google Form. Pindai QR atau masukkan tautan ujian, lalu jalankan sesi melalui antarmuka yang dirancang khusus untuk kebutuhan ujian.</p>
+        <p class="lead">Aplikasi Android pendamping ujian berbasis Google Forms. Pindai barcode atau masukkan tautan ujian, termasuk shortlink yang memiliki halaman perantara. Aplikasi memeriksa tujuan akhirnya sebelum sesi ujian dibuka.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="./google-form-exam-lock.apk?v=3.2.0" download="Google-Form-Exam-Lock-v3.2.0.apk">Unduh APK <span>↓</span></a>
+          <a class="btn btn-primary" href="./google-form-exam-lock.apk?v=3.3.0" download="Google-Form-Exam-Lock-v3.3.0.apk">Unduh APK <span>↓</span></a>
           <a class="btn btn-secondary" href="#fitur">Lihat fitur <span>↓</span></a>
         </div>
-        <div class="download-meta"><span class="bullet">●</span> Android APK <span>•</span> Versi 3.2.0 <span>•</span> 2.8 MB</div>
+        <div class="download-meta"><span class="bullet">●</span> Android APK <span>•</span> Versi 3.3.0 <span>•</span> Verifikasi shortlink manual</div>
       </div>
       <div class="hero-art"><img src="./hero-3d.webp" alt="Visual 3D smartphone ujian Google Form, pemindai QR, dan perisai keamanan" width="1050" height="700" fetchpriority="high"></div>
     </section>
 
     <div class="wrap trustbar" aria-label="Ringkasan fitur">
-      <div class="trust"><div class="trust-icon">▦</div><div><strong>Pindai QR Code</strong><span>Akses tautan ujian dengan QR</span></div></div>
-      <div class="trust"><div class="trust-icon">↗</div><div><strong>Input tautan</strong><span>Masukkan link ujian secara manual</span></div></div>
-      <div class="trust"><div class="trust-icon">⛨</div><div><strong>Perlindungan sesi</strong><span>Fitur pendamping selama ujian</span></div></div>
+      <div class="trust"><div class="trust-icon">▦</div><div><strong>Pindai barcode</strong><span>QR Code dan format barcode yang didukung</span></div></div>
+      <div class="trust"><div class="trust-icon">↗</div><div><strong>Input tautan</strong><span>Gunakan tautan langsung atau shortlink</span></div></div>
+      <div class="trust"><div class="trust-icon">⛨</div><div><strong>Verifikasi tujuan</strong><span>Periksa alamat akhir sebelum ujian dibuka</span></div></div>
     </div>
 
     <section class="section" id="fitur"><div class="wrap">
-      <div class="section-head"><div class="kicker">Fitur utama</div><h2>Alur ujian dalam satu aplikasi</h2><p class="sub">Fitur pendamping yang membantu peserta membuka formulir ujian dan menjaga fokus selama sesi berlangsung.</p></div>
+      <div class="section-head"><div class="kicker">Fitur utama</div><h2>Alur ujian dalam satu aplikasi</h2><p class="sub">Fitur pendamping untuk membaca barcode, menangani tautan pendek, dan memastikan tujuan ujian benar sebelum sesi dimulai.</p></div>
       <div class="grid">
-        <article class="feature"><div class="ico">▦</div><h3>Pindai QR Code</h3><p>Buka tautan ujian dengan memindai kode QR yang dibagikan oleh pengawas.</p></article>
-        <article class="feature"><div class="ico">↗</div><h3>Masukkan tautan</h3><p>Tempel atau ketik tautan Google Form, termasuk tautan pendek yang didukung aplikasi.</p></article>
-        <article class="feature"><div class="ico">⛨</div><h3>Perlindungan sesi</h3><p>Pengaturan perlindungan aplikasi diterapkan ketika peserta berada di area ujian.</p></article>
-        <article class="feature"><div class="ico">▣</div><h3>Tampilan terpusat</h3><p>Google Form dibuka melalui aplikasi sehingga alur masuk ujian lebih sederhana.</p></article>
+        <article class="feature"><div class="ico">▦</div><h3>Pindai QR dan barcode</h3><p>Pindai barcode ujian dari pengawas menggunakan format yang didukung pemindai perangkat.</p></article>
+        <article class="feature"><div class="ico">↗</div><h3>Masukkan tautan</h3><p>Tempel atau ketik alamat Google Forms secara langsung maupun tautan pendek.</p></article>
+        <article class="feature"><div class="ico">⇢</div><h3>Verifikasi shortlink manual</h3><p>Jika tautan menampilkan halaman perantara, selesaikan langkahnya secara manual, misalnya menekan tombol Melewati pada layanan shortlink.</p></article>
+        <article class="feature"><div class="ico">✓</div><h3>Validasi tujuan Google Forms</h3><p>Sesi ujian hanya dibuka setelah alamat akhir terverifikasi sebagai halaman respons Google Forms (/viewform).</p></article>
+        <article class="feature"><div class="ico">⛨</div><h3>Perlindungan sesi</h3><p>Perlindungan layar dan pengaturan sesi diaktifkan setelah tujuan formulir berhasil diverifikasi.</p></article>
       </div>
     </div></section>
 
     <section class="section"><div class="wrap">
-      <div class="section-head"><div class="kicker">Cara menggunakan</div><h2>Tiga langkah sederhana</h2><p class="sub">Ikuti petunjuk pengawas dan gunakan tautan ujian yang telah dibagikan.</p></div>
+      <div class="section-head"><div class="kicker">Cara menggunakan</div><h2>Tiga langkah sederhana</h2><p class="sub">Ikuti petunjuk pengawas. Jika shortlink menampilkan halaman perantara, selesaikan langkah yang diminta di dalam aplikasi.</p></div>
       <div class="steps">
         <article class="step"><div class="num">LANGKAH 01</div><h3>Buka aplikasi</h3><p>Jalankan GOOGLE FORM EXAM LOCK pada perangkat Android.</p></article>
-        <article class="step"><div class="num">LANGKAH 02</div><h3>Pindai QR atau masukkan tautan</h3><p>Gunakan QR Code atau kolom tautan untuk membuka Google Form yang ditentukan.</p></article>
-        <article class="step"><div class="num">LANGKAH 03</div><h3>Kerjakan ujian</h3><p>Ikuti arahan pengawas dan selesaikan ujian sesuai ketentuan yang berlaku.</p></article>
+        <article class="step"><div class="num">LANGKAH 02</div><h3>Pindai barcode atau masukkan tautan</h3><p>Gunakan barcode atau kolom tautan. Bila halaman perantara muncul, tekan tombol yang disediakan oleh layanan tersebut.</p></article>
+        <article class="step"><div class="num">LANGKAH 03</div><h3>Verifikasi dan mulai ujian</h3><p>Aplikasi memeriksa alamat akhir. Sesi ujian dimulai hanya jika tujuan merupakan halaman respons Google Forms.</p></article>
       </div>
-      <div class="notice"><strong>Catatan:</strong> GOOGLE FORM EXAM LOCK merupakan aplikasi pendamping untuk membuka Google Form. Pengaturan ujian, isi soal, penilaian, dan pengawasan tetap mengikuti kebijakan guru atau penyelenggara ujian. Perlindungan aplikasi bukan pengganti pengawasan langsung.</div>
+      <div class="notice"><strong>Catatan:</strong> Aplikasi tidak menekan tombol iklan secara otomatis atau melewati CAPTCHA/login. Sebagian layanan shortlink mungkin tidak dapat diselesaikan jika memerlukan CAPTCHA, login, membuka tab baru, atau mekanisme yang tidak didukung. Jika tujuan akhirnya bukan halaman respons Google Forms (/viewform), sesi ujian tidak akan dibuka. Pengaturan ujian, isi soal, penilaian, dan pengawasan tetap mengikuti kebijakan guru atau penyelenggara ujian.</div>
     </div></section>
 
     <section class="section"><div class="wrap">
-      <div class="download-panel"><div><div class="kicker">Unduhan aplikasi</div><strong>Pasang GOOGLE FORM EXAM LOCK</strong><span>APK Android • Versi 3.2.0 • 2.8 MB</span></div><a class="btn btn-primary" href="./google-form-exam-lock.apk?v=3.2.0" download="Google-Form-Exam-Lock-v3.2.0.apk">Unduh APK v3.2.0 <span>↓</span></a></div>
+      <div class="download-panel"><div><div class="kicker">Unduhan aplikasi</div><strong>Pasang GOOGLE FORM EXAM LOCK</strong><span>APK Android • Versi 3.3.0 • Verifikasi shortlink manual</span></div><a class="btn btn-primary" href="./google-form-exam-lock.apk?v=3.3.0" download="Google-Form-Exam-Lock-v3.3.0.apk">Unduh APK v3.3.0 <span>↓</span></a></div>
     </div></section>
 
     <section class="section"><div class="wrap">
